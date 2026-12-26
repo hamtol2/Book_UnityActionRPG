@@ -13,6 +13,11 @@
 <a href="https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=379009863">알라딘</a>
 </p>
 
+<p align="center">
+<a href="https://youtu.be/Q7_wX7qL4ZU"><img src="https://img.youtube.com/vi/Q7_wX7qL4ZU/maxresdefault.jpg" alt="유니티를 활용한 RPG 게임 개발 소개 영상" width="560"></a><br>
+<a href="https://youtu.be/Q7_wX7qL4ZU">▶ 소개 영상 보기 (1분 29초)</a>
+</p>
+
 「유니티를 활용한 RPG 게임 개발」의 예제 프로젝트 저장소입니다.
 플레이어 이동부터 전투, 몬스터 AI, 인벤토리, 퀘스트, 보스전, 빌드까지 액션 RPG 한 편을 하나의 프로젝트로 완성합니다.
 
