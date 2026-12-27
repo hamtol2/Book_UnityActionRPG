@@ -14,8 +14,8 @@
 </p>
 
 <p align="center">
-<a href="https://youtu.be/Q7_wX7qL4ZU"><img src="https://img.youtube.com/vi/Q7_wX7qL4ZU/maxresdefault.jpg" alt="유니티를 활용한 RPG 게임 개발 소개 영상" width="560"></a><br>
-<a href="https://youtu.be/Q7_wX7qL4ZU">▶ 소개 영상 보기 (1분 29초)</a>
+<a href="https://youtu.be/KkoCYxqxbQg"><img src="https://img.youtube.com/vi/KkoCYxqxbQg/maxresdefault.jpg" alt="유니티를 활용한 RPG 게임 개발 소개 영상" width="560"></a><br>
+<a href="https://youtu.be/KkoCYxqxbQg">▶ 소개 영상 보기 (1분 2초)</a>
 </p>
 
 「유니티를 활용한 RPG 게임 개발」의 예제 프로젝트 저장소입니다.
